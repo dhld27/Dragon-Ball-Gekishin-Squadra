@@ -1,10 +1,10 @@
-# *** Dragon Ball Gekishin Squadra***
+# ***Dragon Ball Gekishin Squadra***
 A simple **Interactive Text-based Python game** where you pick your favorite Dragon Ball character,  
 choose your lane, strategise your moves, and battle your way to obtain the ***Dragon Ball Core***.
 
 ---
 
-# *** Gameplay***
+# ***Gameplay***
   *1. Pick a character*
       - Goku (Damage)
       - Vegeta (Tank)
