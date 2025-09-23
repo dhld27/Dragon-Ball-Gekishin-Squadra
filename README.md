@@ -1,10 +1,10 @@
-***# Dragon Ball Gekishin Squadra***
+# *** Dragon Ball Gekishin Squadra***
 A simple **Interactive Text-based Python game** where you pick your favorite Dragon Ball character,  
 choose your lane, strategise your moves, and battle your way to obtain the ***Dragon Ball Core***.
 
 ---
 
-***# Gameplay***
+# *** Gameplay***
   *1. Pick a character*
       - Goku (Damage)
       - Vegeta (Tank)
@@ -28,7 +28,7 @@ choose your lane, strategise your moves, and battle your way to obtain the ***Dr
 
 --- 
 
-***### How to Run***
+# ***How to Run***
 
   *1. Clone this repository or download the script:*
   
@@ -46,7 +46,7 @@ choose your lane, strategise your moves, and battle your way to obtain the ***Dr
 
 ---
 
-***# Preview***
+# ***Preview***
 When you run the game, you will be greeted with ASCII art and prompted to make your choice step by step.
 
 Example flow:
@@ -59,14 +59,14 @@ You choose goku, now pick your lane for the battlefield!
 
 ---
 
-***# Requirements***
+# ***Requirements***
 the requirements you need to have for running this python script are:
   1. Python 3.x
   2. No additional libraries needed
 
 ---
 
-***# Todo or Future Improvements***
+# ***Todo or Future Improvements***
 there will be more features to this simple program which are: 
   1. Add more Dragon Ball characters
   2. Introduce NPC enemies
@@ -75,6 +75,6 @@ there will be more features to this simple program which are:
 
 ---
 
-***# License***
+# ***License***
 This project is for fun and enducational purposes. Not affiliated with Dragon Ball or Toei Animation.
 
